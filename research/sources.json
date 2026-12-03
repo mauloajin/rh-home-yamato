@@ -1,0 +1,32 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "csvName": "株式会社アールエイチホーム｜リノベーション・リフォーム 神奈川 大和",
+    "method": "Direct public Google Maps verification",
+    "officialMapsLinkFound": false,
+    "suggestedSearch": "株式会社アールエイチホーム 神奈川県大和市深見台4-15-14",
+    "checkedDate": "2026-12-03",
+    "source": "https://www.google.com/maps/place/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%A2%E3%83%BC%E3%83%AB%E3%82%A8%E3%82%A4%E3%83%81%E3%83%9B%E3%83%BC%E3%83%A0%EF%BD%9C%E3%83%AA%E3%83%8E%E3%83%99%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%BB%E3%83%AA%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0+%E7%A5%9E%E5%A5%88%E5%B7%9D+%E5%A4%A7%E5%92%8C/@35.4755353,139.4658692,17z/data=!3m1!4b1!4m6!3m5!1s0x6018573bff11a073:0x97ba85b1f7208653!8m2!3d35.4755353!4d139.4658692!16s%2Fg%2F11vhy4chm0?entry=ttu&g_ep=EgoyMDI2MTEzMC4wIKXMDSoASAFQAw%3D%3D"
+  },
+  "sources": [
+    "https://www.google.com/maps/place/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%A2%E3%83%BC%E3%83%AB%E3%82%A8%E3%82%A4%E3%83%81%E3%83%9B%E3%83%BC%E3%83%A0%EF%BD%9C%E3%83%AA%E3%83%8E%E3%83%99%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%BB%E3%83%AA%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0+%E7%A5%9E%E5%A5%88%E5%B7%9D+%E5%A4%A7%E5%92%8C/@35.4755353,139.4658692,17z/data=!3m1!4b1!4m6!3m5!1s0x6018573bff11a073:0x97ba85b1f7208653!8m2!3d35.4755353!4d139.4658692!16s%2Fg%2F11vhy4chm0?entry=ttu&g_ep=EgoyMDI2MTEzMC4wIKXMDSoASAFQAw%3D%3D",
+    "https://www.rhhome.jp/",
+    "https://www.rhhome.jp/company.html",
+    "https://www.rhhome.jp/service.html",
+    "https://www.rhhome.jp/contact.html"
+  ],
+  "photoSource": {
+    "folder": "",
+    "hero": null,
+    "detail": null
+  },
+  "omissions": [
+    "Google名はCSV登録の長名を暫定採用。公式ホーム/会社案内/事業内容/問い合わせページにGoogleMapsリンクや埋め込みは確認できず、公式出所のMaps URLは返せない。親の公開Maps検索・直接確認で最終確定する。",
+    "不動産仲介・販売・賃貸管理の業務を公式で確認できないためRealEstateAgent型は採用せず、LocalBusinessおよびHomeAndConstructionBusinessとする。",
+    "施工費、見積費、契約条件、補助金、ローン、投資効果、資産価値向上の保証は確認できないため掲載しない。",
+    "物件・施工写真の使用許諾を確認していないためnoPhoto。代表者名等の掲載は必要ないため省略。",
+    "お問い合わせフォームの実送信は行っておらず、送信成功を保証しない。",
+    "rh-home-siteは公式ドメインrhhome.jpと同じVercelプロジェクトであるため変更しない。独立したサイテーション用rh-home-yamatoを新規公開する。"
+  ]
+}
